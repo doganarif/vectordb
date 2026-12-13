@@ -1,3 +1,5 @@
+![VectorDB — In-memory vector search with FastAPI](.github/cover.png)
+
 # VectorDB
 
 <div align="center">
